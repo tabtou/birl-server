@@ -1,3 +1,7 @@
+[简体中文](README_zh-CN.md) | [English](README.md)
+
+---
+
 ## COMPILADOR DE BIRL ##
 O compilador de BIRL é um server que recebe um JSON com o código BIRL e a entrada padrão do programa e retorna a saída padrão, saída de erro e eventuais erros de compilação em JSON para que a view possa interpretar e mostrar ao usuário.
 
